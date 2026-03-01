@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ink of India | Where Tradition Speaks in Color</title>
+    <!-- Google Fonts: Outfit for bold headings, Inter for body -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@700;800;900&display=swap"
+        rel="stylesheet">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Ink Splash Loader -->
+    <div id="loader">
+        <div class="ink-splash"></div>
+        <h2 class="loader-text">INK OF INDIA</h2>
+    </div>
+
+    <!-- Scroll Progress Bar -->
+    <div class="scroll-progress"></div>
+
+    <!-- Navigation -->
+    <nav id="navbar">
+        <div class="logo">INK OF INDIA</div>
+        <ul class="nav-links">
+            <li><a href="#hero">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#featured">Featured</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <div class="hamburger">
+            <i class="fas fa-bars"></i>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero">
+        <div class="hero-bg-animated"></div>
+        <div class="hero-content">
+            <h1 class="bold-reveal">INK OF INDIA</h1>
+            <p class="subtitle fade-in">Where Tradition Speaks in Color</p>
+            <a href="#featured" class="btn-primary ripple-btn" onclick="playClickSound()">Explore Art</a>
+        </div>
+        <div class="floating-strokes">
+            <div class="stroke s1"></div>
+            <div class="stroke s2"></div>
+            <div class="stroke s3"></div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="reveal-section">
+        <div class="container">
+            <h2 class="section-title">THE SOUL OF <span>INDIA</span></h2>
+            <div class="about-grid">
+                <div class="about-text">
+                    <p>India's art is a bold manifestation of its diverse culture, deep-rooted traditions, and rich
+                        history. From the intricate patterns of the tribal villages to the majestic strokes of royal
+                        courts, every art form screams power, devotion, and life.</p>
+                    <p>Experience the unapologetic vibrancy of Indian heritage, crafted by hands that have passed down
+                        secrets through generations.</p>
+                </div>
+                <div class="about-stats">
+                    <div class="stat-box">
+                        <h3>5000+</h3>
+                        <p>Years of History</p>
+                    </div>
+                    <div class="stat-box">
+                        <h3>100+</h3>
+                        <p>Unique Art Styles</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Art Forms -->
+    <section id="featured" class="reveal-section bg-darker">
+        <div class="container">
+            <h2 class="section-title">LEGENDARY <span>ART FORMS</span></h2>
+            <div class="art-carousel">
+                <!-- Art Card 1 -->
+                <div class="art-card">
+                    <div class="card-img" style="background-image: url('images/madhubani.png');"></div>
+                    <div class="card-content">
+                        <h3>Madhubani</h3>
+                        <p>Fingers, twigs, brushes, nib-pens, and matchsticks painted with natural dyes and pigments.
+                        </p>
+                        <button class="btn-outline ripple-btn" onclick="playClickSound()">Explore More</button>
+                    </div>
+                </div>
+                <!-- Art Card 2 -->
+                <div class="art-card">
+                    <div class="card-img" style="background-image: url('images/warli.png');"></div>
+                    <div class="card-content">
+                        <h3>Warli</h3>
+                        <p>Tribal art mostly created by the tribal people from the North Sahyadri Range.</p>
+                        <button class="btn-outline ripple-btn" onclick="playClickSound()">Explore More</button>
+                    </div>
+                </div>
+                <!-- Art Card 3 -->
+                <div class="art-card">
+                    <div class="card-img" style="background-image: url('images/pattachitra.png');"></div>
+                    <div class="card-content">
+                        <h3>Pattachitra</h3>
+                        <p>Traditional, cloth-based scroll painting based in the states of Odisha and West Bengal.</p>
+                        <button class="btn-outline ripple-btn" onclick="playClickSound()">Explore More</button>
+                    </div>
+                </div>
+                <!-- Art Card 4 -->
+                <div class="art-card">
+                    <div class="card-img" style="background-image: url('images/kalamkari.png');"></div>
+                    <div class="card-content">
+                        <h3>Kalamkari</h3>
+                        <p>Hand-painted or block-printed cotton textile produced in Isfahan and Indian states.</p>
+                        <button class="btn-outline ripple-btn" onclick="playClickSound()">Explore More</button>
+                    </div>
+                </div>
+                <!-- Art Card 5 -->
+                <div class="art-card">
+                    <div class="card-img" style="background-image: url('images/tanjore.png');"></div>
+                    <div class="card-content">
+                        <h3>Tanjore Painting</h3>
+                        <p>Classical South Indian painting style celebrating golden relief work and vivid colors.</p>
+                        <button class="btn-outline ripple-btn" onclick="playClickSound()">Explore More</button>
+                    </div>
+                </div>
+                <!-- Art Card 6 -->
+                <div class="art-card">
+                    <div class="card-img"
+                        style="background-image: url('https://images.unsplash.com/photo-1636130454378-0cf8ccedbc6b?q=80&w=800&auto=format&fit=crop');">
+                    </div>
+                    <div class="card-content">
+                        <h3>Gond Art</h3>
+                        <p>Folk and tribal art practiced by one of the largest tribes in India, visualizing life and
+                            nature.</p>
+                        <button class="btn-outline ripple-btn" onclick="playClickSound()">Explore More</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="reveal-section">
+        <div class="container">
+            <h2 class="section-title">THE <span>GALLERY</span></h2>
+
+            <div class="gallery-filters">
+                <button class="filter-btn active" data-filter="all" onclick="playClickSound()">All</button>
+                <button class="filter-btn" data-filter="paintings" onclick="playClickSound()">Paintings</button>
+                <button class="filter-btn" data-filter="tribal" onclick="playClickSound()">Tribal</button>
+                <button class="filter-btn" data-filter="crafts" onclick="playClickSound()">Crafts</button>
+            </div>
+
+            <div class="gallery-grid">
+                <div class="gallery-item paintings">
+                    <img src="https://images.unsplash.com/photo-1620645607973-7729fecc0e48?q=80&w=600&auto=format&fit=crop"
+                        alt="Painting 1">
+                    <div class="overlay"><span>Royal Brush</span></div>
+                </div>
+                <div class="gallery-item tribal">
+                    <img src="https://images.unsplash.com/photo-1565545366432-8874659b8be9?q=80&w=600&auto=format&fit=crop"
+                        alt="Tribal 1">
+                    <div class="overlay"><span>Tribal Roots</span></div>
+                </div>
+                <div class="gallery-item crafts">
+                    <img src="https://images.unsplash.com/photo-1605806616949-1e87b487cb2a?q=80&w=600&auto=format&fit=crop"
+                        alt="Craft 1">
+                    <div class="overlay"><span>Handcrafted Glory</span></div>
+                </div>
+                <div class="gallery-item paintings">
+                    <img src="https://images.unsplash.com/photo-1577083988582-74d1a52de1bb?q=80&w=600&auto=format&fit=crop"
+                        alt="Painting 2">
+                    <div class="overlay"><span>Divine Strokes</span></div>
+                </div>
+                <div class="gallery-item tribal">
+                    <img src="https://images.unsplash.com/photo-1616423547161-55eb8436cdba?q=80&w=600&auto=format&fit=crop"
+                        alt="Tribal 2">
+                    <div class="overlay"><span>Wild Expressions</span></div>
+                </div>
+                <div class="gallery-item crafts">
+                    <img src="https://images.unsplash.com/photo-1610447196011-85bce950c4db?q=80&w=600&auto=format&fit=crop"
+                        alt="Craft 2">
+                    <div class="overlay"><span>Earthen Magic</span></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="reveal-section bg-darker">
+        <div class="container">
+            <h2 class="section-title">IGNITE YOUR <span>PASSION</span></h2>
+            <div class="contact-wrapper">
+                <form id="contact-form" class="animated-form">
+                    <div class="input-group">
+                        <input type="text" id="name" required>
+                        <label for="name">Your Name</label>
+                    </div>
+                    <div class="input-group">
+                        <input type="email" id="email" required>
+                        <label for="email">Your Email</label>
+                    </div>
+                    <div class="input-group">
+                        <textarea id="message" rows="4" required></textarea>
+                        <label for="message">Your Message</label>
+                    </div>
+                    <button type="submit" class="btn-primary form-submit ripple-btn" onclick="playClickSound()">Send
+                        Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <h2>INK OF INDIA</h2>
+            <p>Celebrate the relentless spirit of Indian craftsmanship.</p>
+            <div class="social-icons">
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-youtube"></i></a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            &copy; 2026 Ink of India. Boldly Crafted.
+        </div>
+    </footer>
+
+    <!-- Button Click Sound (Base64 short pop sound) -->
+    <audio id="click-sound"
+        src="data:audio/mp3;base64,SUQzBAAAAAAAI1RTU0UAAAAPAAADTGF2ZjU5LjE2LjEwMAAAAAAAAAAAAAAA//tQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAFhpbmcAAAAPAAAAAgAAAOQAFAoGBwAAAAAAAAAAAAAAAAAAAAAA//twAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABMYXZjNTkuMTguMTAwAAAAAAAAAAAAAAAAJAAAAAAAAA=="
+        preload="auto"></audio>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
